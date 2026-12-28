@@ -2,8 +2,9 @@ import { useState } from 'react'
 import Header from './components/headerCom.jsx'
 import Container from './components/containerCom.jsx'
 import BookOrder from './components/bookOrderCom.jsx'
-import CardsControlled from './components/cardsControlledCom';
-import CardsUncontrolled from './components/cardsUncontrolledCom';
+import CardsControlled from './components/cardsControlledCom.jsx';
+import CardsUncontrolled from './components/cardsUncontrolledCom.jsx';
+import Timer from './components/timerCom.jsx';
 
 
 import './App.css'
@@ -12,7 +13,7 @@ function App() {
   
 
   return (
-    <>
+    <div className='mainDiv'>
       <h1>Задание 1</h1>
       <Header />
       <Container />
@@ -20,8 +21,10 @@ function App() {
       <BookOrder />
       <h1>Задание 3</h1>
       <CardsControlled />
-      <CardsUncontrolled />      
-    </>
+      <CardsUncontrolled />
+      <h1>Задание 4</h1>      
+      <Timer />
+    </div>
   )
 }
 
