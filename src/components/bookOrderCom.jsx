@@ -129,7 +129,7 @@ const BookOrder = ()=>{
                     ))}
                 </section>
             
-                {bookSelected.type==="paper" ? <DeliveryOptions deliveryProp={delivery} deliveryUpdate={updateDelivery} pickupPoints={pickup_points} checkboxGift={setIsGift}/> : ''}
+                {bookSelected.type==="paper" ? <DeliveryOptions deliveryProp={delivery} deliveryUpdate={updateDelivery} pickupPoints={pickup_points}/> : ''}
                 <GiftSection isGift={isGift} giftNote={giftNote} onChangeProp={handleGiftChange}/>
                 <OrderSummary booksCount={booksCount} total={total} />
 

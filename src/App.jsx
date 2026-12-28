@@ -5,6 +5,7 @@ import BookOrder from './components/bookOrderCom.jsx'
 import CardsControlled from './components/cardsControlledCom.jsx';
 import CardsUncontrolled from './components/cardsUncontrolledCom.jsx';
 import Timer from './components/timerCom.jsx';
+import Quotes from './components/quotesCom.jsx'
 
 
 import './App.css'
@@ -24,6 +25,8 @@ function App() {
       <CardsUncontrolled />
       <h1>Задание 4</h1>      
       <Timer />
+      <h1>Задание 5</h1>
+      <Quotes />
     </div>
   )
 }
